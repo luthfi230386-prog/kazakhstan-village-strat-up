@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kazakhstan Build from the Steppe</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #f59e0b;
+      --light: #f8fafc;
+      --gray: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--primary);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: white;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: auto;
+      color: #e5e7eb;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* VIDEO SECTION */
+    .video-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 4rem 1.5rem;
+    }
+
+    .video-wrapper {
+      width: 100%;
+      max-width: 900px;
+      aspect-ratio: 16 / 9;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,.15);
+      background: black;
+    }
+
+    .video-wrapper video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,.06);
+      transition: transform .3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      margin-bottom: .75rem;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: .95rem;
+    }
+
+    .highlight {
+      background: #020617;
+      color: white;
+      border-radius: 24px;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .highlight h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .highlight p {
+      color: #cbd5f5;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: .9rem;
+      color: var(--gray);
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 3rem 1rem;
+      }
+
+      section,
+      .video-section {
+        padding: 3rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Build from the Steppe</h1>
+  <p>
+    A premium brand inspired by Kazakhstan’s heritage, blending cultural identity with modern innovation
+    through high-quality merchandise and awards.
+  </p>
+</header>
+
+<section>
+  <h2 style="margin-bottom:2rem">About the Brand</h2>
+  <p style="max-width:760px;color:#475569">
+    Build from the Steppe represents the spirit of progress rooted in tradition. The eagle symbolizes vision
+    and freedom, while the steppe elements, mountains, and rising sun reflect strength, growth, and cultural pride.
+  </p>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="video-section">
+  <div class="video-wrapper">
+    <video controls autoplay muted loop>
+      <source src="video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+<section>
+  <h2 style="margin-bottom:2rem">Our Products</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Crystal Award Plaques</h3>
+      <p>Elegant plaques crafted for recognition, achievements, and corporate awards.</p>
+    </div>
+    <div class="card">
+      <h3>Drinkware</h3>
+      <p>Premium tumblers and mugs designed for daily use with lasting quality.</p>
+    </div>
+    <div class="card">
+      <h3>Apparel & Caps</h3>
+      <p>Comfortable T-shirts and hats featuring bold cultural-inspired designs.</p>
+    </div>
+    <div class="card">
+      <h3>Bags & Accessories</h3>
+      <p>Tote bags, backpacks, keychains, and badges that combine function and style.</p>
+    </div>
+  </div>
+</section>
+
+<section class="highlight">
+  <h2>Why Choose Build from the Steppe?</h2>
+  <p>
+    We create meaningful products that tell a story — designed for startups, communities,
+    and organizations that value authenticity, innovation, and identity.
+  </p>
+</section>
+
+<footer>
+  © 2026 Build from the Steppe · Kazakhstan · Innovation · Culture
+</footer>
+
+</body>
+</html>
